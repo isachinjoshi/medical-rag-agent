@@ -1,0 +1,27 @@
+# Environment
+.env
+.env.*
+
+# Original large dataset (use ai-medical-chatbot-trimmed.csv instead)
+ai-medical-chatbot.csv
+
+# ChromaDB
+chroma_medical_db/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
